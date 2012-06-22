@@ -1,1 +1,1 @@
-Welcome to the Kitab-Al-Shifa wiki!
+[[How to trade a shift]]
